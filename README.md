@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="docs/marca-readme.svg" alt="Raízes do Nordeste. Priscila Pereira Lima Costa, RU 5327111, versão 1.9." width="100%">
+  <img src="docs/marca-readme.svg" alt="Raizes do Nordeste. Priscila Pereira Lima Costa, RU 5327111, versao 1.9." width="100%">
 </p>
 
 <p align="center">
-  Pedido em vários canais · estoque por unidade · pagamento simulado · fidelidade com consentimento
+  Pedido em varios canais · estoque por unidade · pagamento simulado · fidelidade com consentimento
 </p>
 
 <p align="center">
@@ -11,10 +11,10 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="http://127.0.0.1:8000/openapi.json"><strong>OpenAPI</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="http://127.0.0.1:8000/health"><strong>Saúde</strong></a>
+  <a href="http://127.0.0.1:8000/health"><strong>Saude</strong></a>
 </p>
 
-Trilha de **Back-end** da rede de lanchonetes **Raízes do Nordeste**. O mesmo contrato atende aplicativo, site, totem, balcão e retirada.
+Trilha de **Back-end** da rede de lanchonetes **Raizes do Nordeste**. O mesmo contrato atende aplicativo, site, totem, balcão e retirada.
 
 | Aluna | RU | Versão |
 | --- | --- | --- |
