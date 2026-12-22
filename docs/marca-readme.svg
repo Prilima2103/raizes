@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Ra�zes do Nordeste</title>
+  <desc id="desc">Priscila Pereira Lima Costa, RU 5327111, vers�o 1.9</desc>
+  <rect width="1200" height="248" fill="#efe4d4"/>
+  <rect x="8" y="8" width="1184" height="232" rx="28" fill="#2a4538"/>
+  <circle cx="78" cy="118" r="28" fill="none" stroke="#f6f1e8" stroke-opacity="0.45" stroke-width="1.4"/>
+  <text x="78" y="124" text-anchor="middle" fill="#f6f1e8" font-family="Georgia, 'Times New Roman', serif" font-size="15">RN</text>
+  <text x="128" y="72" fill="#f6f1e8" fill-opacity="0.68" font-family="'Segoe UI', sans-serif" font-size="12" letter-spacing="3.2">TECNOLOGIA, TRADI��O E ESCALA</text>
+  <text x="128" y="116" fill="#f6f1e8" font-family="Georgia, 'Times New Roman', serif" font-size="38">Ra�zes do Nordeste</text>
+  <rect x="128" y="132" width="64" height="2" rx="1" fill="#c4a394"/>
+  <text x="128" y="164" fill="#f6f1e8" fill-opacity="0.88" font-family="'Segoe UI', sans-serif" font-size="16">Contrato da API para pedido, estoque, pagamento e fidelidade</text>
+  <text x="128" y="196" fill="#f6f1e8" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="0.7">PRISCILA PEREIRA LIMA COSTA  �  RU 5327111</text>
+  <rect x="1024" y="36" width="132" height="32" rx="16" fill="#f6f1e8" fill-opacity="0.08" stroke="#f6f1e8" stroke-opacity="0.35"/>
+  <text x="1090" y="57" text-anchor="middle" fill="#f6f1e8" font-family="'Segoe UI', sans-serif" font-size="14">vers�o 1.9</text>
+</svg>

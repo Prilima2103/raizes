@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.env
+*.db
+*.db-wal
+*.db-shm
+logs/
+.idea/
+.vscode/
+
+# Enunciados da disciplina e pacotes locais ficam fora do repositório.
+Roteiro*.pdf
+Projeto Multidisciplinar*.pdf
+*.zip
